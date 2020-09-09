@@ -1,0 +1,1 @@
+Every company needs a good business plan.
