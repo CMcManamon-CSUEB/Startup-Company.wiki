@@ -1,13 +1,13 @@
 Every company needs a good business plan.
 
-A. [Company Name](wiki/Company-Name)
+A. [Company Name](Company-Name)
 
-B. [Long Term Vision Statement](wiki/Long-Term-Vision-Statement)
+B. [Long Term Vision Statement](Long-Term-Vision-Statement)
 
-C. [External Opportunities](wiki/External-Opportunities)
+C. [External Opportunities](External-Opportunities)
 
-D. [Teams](wiki/Teams)
+D. [Teams](Teams)
 
-E. [Strategy](wiki/Strategy)
+E. [Strategy](Strategy)
 
-F. [Slogan](wiki/Slogan)
+F. [Slogan](Slogan)
