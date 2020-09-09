@@ -1,0 +1,1 @@
+These external opportunities exist:
