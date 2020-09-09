@@ -1,5 +1,5 @@
-[Core Values](wiki/Core-Values)
+[Core Values](Core-Values)
 
-[Motivation](wiki/Motivation)
+[Motivation](Motivation)
 
-[Summary](wiki/Summary)
+[Summary](Summary)
