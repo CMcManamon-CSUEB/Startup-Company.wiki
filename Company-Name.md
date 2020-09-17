@@ -1,1 +1,1 @@
-Our company is called [...]
+Our company is called Planet Filter.
