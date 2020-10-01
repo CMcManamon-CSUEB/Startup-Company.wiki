@@ -5,4 +5,4 @@ External opportunities which may grow our market and increase profitability incl
 * Advances in AI
 * Growth of Eco-friendly trends
 * Technology that allows greater recovery of reusable and recyclable materials from garbage.
-* Improvements in image cognition software to further identify recyclables.
+* Improvements in image recognition software to further identify recyclables.
