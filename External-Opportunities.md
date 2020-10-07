@@ -8,7 +8,9 @@ External opportunities which may grow our market and increase profitability incl
 * [StartSomeGood](https://www.startsomegood.com/)
     * StartSomeGood is a site for crowdfunding projects that benefit society. They’ve raised tens of millions of dollars for projects including environmental cleanup.
 * [ERI](https://eridirect.com/)
-    * o	ERI is one of the largest electronic waste recycling operations in the world with processing facilities throughout the US. We can partner with ERI to handle the tons of electronic waste that our robots will extract from landfills. 
+    * ERI is one of the largest electronic waste recycling operations in the world with processing facilities throughout the US. We can partner with ERI to handle the tons of electronic waste that our robots will extract from landfills. 
+* [Ocean Conservancy](https://oceanconservancy.org/trash-free-seas/international-coastal-cleanup/)
+    * Every year, hundreds of thousands of volunteers around the world participate in the International Coastal Cleanup event hosted by Ocean Conservancy. If we partner with this organization, we’d expose our app to thousands of new users and help them filter out recyclables from the trash they recover along the world’s coastlines.
 * Other indeterminable opportunities which could increase our profitability, cut costs, or lead to strategic pivots include:
     * Unified recycling standards enforced by governments could make our technology invaluable to waste management services.
     * Advances in AI, specifically into image recognition technology, would increase our effectiveness and customer satisfaction.
