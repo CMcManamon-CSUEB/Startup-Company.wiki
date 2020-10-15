@@ -1,7 +1,7 @@
 Summary
 
-Responsibility
-Impact
-Community-focused
-Environmentally friendly
+* Responsibility
+* Impact
+* Community-focused
+* Environmentally friendly
 
