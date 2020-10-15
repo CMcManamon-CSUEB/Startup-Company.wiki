@@ -1,1 +1,3 @@
-Our core values:
+Core Values
+
+Planet Filter is deeply concerned about the future of our planet. To that end, we are committed to being environmentally friendly. But we also know that we’re not in this alone. We strive to involve the community every step along the way, making people feel like active participants in the welfare of this planet. We want to be a responsible company that is concerned not only for the environment, but also for the future of this planet. We want our employees to share this idea, and would like to spread this message towards getting the community involved with keeping the planet cleaner and increasing the efficiency of recycling.
