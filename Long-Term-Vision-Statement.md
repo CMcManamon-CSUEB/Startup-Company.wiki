@@ -1,5 +1,3 @@
-# Long Term Vision
-
  Goals: We want to create a recycling software which uses image recognition in order to determine whether an item is recyclable or not. We will develop an application that allows users to take pictures of garbage to determine whether it is considered recyclable, if the item is considered recyclable then the app will direct you to the nearest proper waste disposal center.  This will help clean up land fills and shorten the amount of time it takes to sort through recyclable garbage. 
 
 Idea come from: Our idea comes from a need to protect the planets resources and to reuse as much as possible Recyclable materials often vary from facility to facility, this creates unique recycling guidelines which depend per city. We can use image recognition in order to reduce, reuse, and recycle more effectively. Humans normally make errors however, with robotic image recognition a robot can analyze things at a much faster rate saving both time and energy. 
