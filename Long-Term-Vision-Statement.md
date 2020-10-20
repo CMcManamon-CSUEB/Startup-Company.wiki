@@ -1,7 +1,4 @@
-Our long term vision statement contains the following points:
-1. what are the goals?
-2. where did your idea come from ( a class, a job, a need)?
-3. what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
+# Long Term Vision
 
  Goals: We want to create a recycling software which uses image recognition in order to determine whether an item is recyclable or not. We will develop an application that allows users to take pictures of garbage to determine whether it is considered recyclable, if the item is considered recyclable then the app will direct you to the nearest proper waste disposal center.  This will help clean up land fills and shorten the amount of time it takes to sort through recyclable garbage. 
 
