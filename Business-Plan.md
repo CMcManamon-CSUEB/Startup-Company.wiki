@@ -1,6 +1,6 @@
-Every company needs a good business plan.
+[<- Home](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki)   ----   [Cultural Policy ->](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Cultural-Policy)
 
-A. [Company Name](Company-Name)
+## Planet Filter
 
 B. [Long Term Vision Statement](Long-Term-Vision-Statement)
 
