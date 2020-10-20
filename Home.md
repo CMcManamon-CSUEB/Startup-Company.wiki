@@ -1,4 +1,4 @@
-### Planet Filter: A Startup Company
+### Planet Filter
 
 * [Business Plan](wiki/Business-Plan)
 
