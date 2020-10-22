@@ -6,3 +6,7 @@ Stuart Jonathan Russel is a Professor of Electrical Engineering and Computer Sci
 
 
 ***
+## Brian Scudamore
+![Brian Scudamore] (https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/Brian%20Scudamore.png)
+
+Brian Scudamore is currently the founder and CEO of the 1-800-GOT-JUNK company. This company is currently the largest privately held trash company in the world. Scudamore uses trash that he collects and stores them at his private landfills. These private landfills are then recycled and redistributed to the population. Currently they are recycling about 65% of their resources. With the help of Planet Filter, Scudamore would be able to recycle landfills at an exponential rate. Through using AI and the vast amount of landfills at our disposal, we would be able to recycle and filter almost 80% of the recyclables. Scudamore’s expertise in the landfill industry will provide us with the testing platform that we need in order to expand and test our product in real life situations. We are glad to have Scudamore on our executive board and hope to innovate our ideas even further with his assistance. 
