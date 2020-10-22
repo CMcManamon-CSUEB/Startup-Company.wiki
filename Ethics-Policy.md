@@ -1,2 +1,2 @@
 * [Core Items](Core-Items)
-* [Board](Board-Members)
+* [Ethics Board Members](Board-Members)
