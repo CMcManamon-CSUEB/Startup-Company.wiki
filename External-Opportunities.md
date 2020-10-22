@@ -7,6 +7,8 @@ External opportunities which may grow our market and increase profitability incl
     * Waste Expo is one of the biggest events in waste management with tens of thousands of yearly attendees. Setting up a booth at this event will give us an opportunity to promote our app to thousands of motivated recyclers. We can also speak one-on-one with potential customers to learn how we can make the app work best for them.
 * [StartSomeGood](https://www.startsomegood.com/)
     * StartSomeGood is a site for crowdfunding projects that benefit society. They’ve raised tens of millions of dollars for projects including environmental cleanup.
+* [Department of Energy](https://www.energy.gov/energy-economy/funding-financing)
+    * The US Department of Energy offers grants for the development of green technologies. Our recyclable capture systems are ideal candidates for funding because we will reduce the need for cleanup activities. 
 * [ERI](https://eridirect.com/)
     * ERI is one of the largest electronic waste recycling operations in the world with processing facilities throughout the US. We can partner with ERI to handle the tons of electronic waste that our robots will extract from landfills. 
 * [Ocean Conservancy](https://oceanconservancy.org/trash-free-seas/international-coastal-cleanup/)
