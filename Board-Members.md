@@ -21,3 +21,8 @@ References:
 * https://www.cnbc.com/2020/08/01/how-the-1-800-got-junk-founder-became-a-multimillionaire.html
 * https://www.jordanharbinger.com/brian-scudamore-how-failure-can-be-your-key-to-success/
 * https://recyclenation.com/green-leaders/brian-scudamore/
+
+
+*** 
+## Tim Cook
+
