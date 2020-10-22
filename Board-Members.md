@@ -1,4 +1,3 @@
-# Board Members
 
 ## Stuart J. Russell
 ![Stuart J. Russell](https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/205px-Stuart_Russell_01.jpg)
