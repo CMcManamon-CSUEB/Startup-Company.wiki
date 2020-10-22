@@ -12,6 +12,11 @@ References
 
 ***
 ## Brian Scudamore
-![Brian Scudamore](https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/Brian%20Scudamore.png)
+![Brian Scudamore](https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/Brian%20Scudamore%20(2).png)
 
-Brian Scudamore is currently the founder and CEO of the 1-800-GOT-JUNK company. This company is currently the largest privately held trash company in the world. Scudamore uses trash that he collects and stores them at his private landfills. These private landfills are then recycled and redistributed to the population. Currently they are recycling about 65% of their resources. With the help of Planet Filter, Scudamore would be able to recycle landfills at an exponential rate. Through using AI and the vast amount of landfills at our disposal, we would be able to recycle and filter almost 80% of the recyclables. Scudamore’s expertise in the landfill industry will provide us with the testing platform that we need in order to expand and test our product in real life situations. We are glad to have Scudamore on our executive board and hope to innovate our ideas even further with his assistance. 
+Brian Scudamore is currently the founder and CEO of the 1-800-GOT-JUNK company. This company is currently the largest privately held trash company in the world. Currently his private landfills are recycling about 65% of their resources. With the help of Planet Filter, Scudamore would be able to recycle landfills at an exponential rate. Brian Scudamore wrote his first book called _Willing to Fail: How Failure Can be Your Key to Success_ he speaks about the ethical issues he faced while starting his companies over a span of 30 years. Through these ethical challenges Scudamore realized through preserving in his trash hauling business, he would be able to help reduce waste in urban areas and help create a healthier living environment. He will serve on this ethical board because of his individuality to solve problems and contribute to society in unique ways. Planet Filter idealizes his strategies as we are striving to create a greener planet through cleaning up the environment. 
+
+References
+*https://www.cnbc.com/2020/08/01/how-the-1-800-got-junk-founder-became-a-multimillionaire.html
+*https://www.jordanharbinger.com/brian-scudamore-how-failure-can-be-your-key-to-success/
+*https://recyclenation.com/green-leaders/brian-scudamore/
