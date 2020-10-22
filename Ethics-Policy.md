@@ -1,2 +1,2 @@
 * [Core Items](Core-Items)
-* [Board](Board)
+* [Board](Board-Members)
