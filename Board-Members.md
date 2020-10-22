@@ -27,6 +27,7 @@ References:
 ## Tim Cook
 
 ![Tim Cook](https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/timcook.png)
+
 Tim Cook is the current CEO of Apple. Cook is an accomplished businessman and brings his expertise in software, commitment for sustainability, and advocacy for privacy rights. As someone who works in software, his knowledge on keeping a business afloat by cutting down costs and generating profit would help in funding our projects and making sure resources can be spent properly. Cook would also be helpful in directing how software can be created to tailor to a user friendly experience and also to abide by ethical uses of image recognition. Cook’s advocacy for user privacy is also an issue that we share, for we want to make sure users can be protected while using our app and do not have to worry about legal issues when using our app. In addition, Cook would help in creating a company culture that encourages sustainability and climate change, as well as inviting people who would agree with our culture. 
 
 References: 
