@@ -6,6 +6,10 @@ Stuart Jonathan Russell is a Professor of Electrical Engineering and Computer Sc
 
 References: 
 
+
+
+
+
 *  Stuart Russell Photo © Bengt Oberger https://creativecommons.org/licenses/by-sa/4.0/
 *  https://www2.eecs.berkeley.edu/Faculty/Homepages/russell.html
 *  https://people.eecs.berkeley.edu/~russell/
