@@ -1,11 +1,11 @@
 ### Planet Filter
 
-* [Business Plan](wiki/Business-Plan)
+* [Item 1 - Business Plan](wiki/Business-Plan)
 
-* [Cultural Policy](wiki/Cultural-Policy)
+* [Item 2 - Cultural Policy](wiki/Cultural-Policy)
 
-* [Ethics Policy](wiki/Ethics-Policy)
+* [Item 3 - Ethics Policy](wiki/Ethics-Policy)
 
-* [Experimentation & Priorities](wiki/Experimentation-Priorities)
+* [Item 4 - Experimentation & Priorities](wiki/Experimentation-Priorities)
 
-* [YouTube Presentation](wiki/YouTube-Presentation)
+* [Item 5 - YouTube Presentation](wiki/YouTube-Presentation)
