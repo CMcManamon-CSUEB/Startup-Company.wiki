@@ -8,10 +8,10 @@
 
 * Leave It Better Than You Found It - It’s not enough to maintain the status quo. We must strive to improve everything we touch, from interactions with customers to reducing waste in our oceans and landfills.
 
-* Responsibility - Being resourceful, not wasteful. Our eco-friendly tactics and promotion of green technology should inspire future generations to make choices that are beneficial to society.
+* Responsibility - Being resourceful, not wasteful. Our Eco-friendly tactics and promotion of green technology should inspire future generations to make choices that are beneficial to society.
 
 * Accountability - We will be accountable for properly pushing updates to make sure our IR technology sorts out trash properly. Incorrect disposals of certain recyclables can cause harmful effects to the environment, and we will make sure our IR methods are thoroughly tested to avoid such a case.
 
-* High standard of technology development - We will work hard to test our technology, and make sure it can properly identify and categorize the different kinds of recyclable parts often found in landfills. The application of our technology can also be used in other fields of science, like biology, engineering, and environmental science. We will be open to cooperate wth like-minded parties to promote a more sustainable future.
+* High standard of technology development - We will work hard to test our technology, and make sure it can properly identify and categorize the different kinds of recyclable parts often found in landfills. The application of our technology can also be used in other fields of science, like biology, engineering, and environmental science. We will be open to cooperate with like-minded parties to promote a more sustainable future.
 
 ## [3B. Ethics Board Members](Board-Members)
