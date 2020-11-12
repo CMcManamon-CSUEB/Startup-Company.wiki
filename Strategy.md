@@ -26,7 +26,7 @@ Objective 2:
 * (2-year goal) Release Stage 2 of the app which implements image recognition software to identify recyclables from a photo.
     * Key Goals
         * 5000 new users in the first month.
-        * 60% success rate identifying a recyclable item on the first try.
+        * 80% success rate identifying a recyclable item on the first try.
 
 Objective 3:
 * (3-year goal): Create prototype trashcans that utilize our technology to demonstrate its use.
