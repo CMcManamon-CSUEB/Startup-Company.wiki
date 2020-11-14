@@ -36,7 +36,8 @@ Objective 3:
 
 
 Objective 4:
-* (5-year goal) Implement the recyclable recognition software in robots.
+* (5-year goal) Implement the recyclable recognition software in robotic sorting machines.
     * Key Goals
-        * Operate 5 robots at a landfill site.
         * Filter 100 cubic meters of landfill garbage.
+        * Recover recyclable materials valued at 10% more than operating costs.
+        * Operate sorting robots at 5 landfill sites.
