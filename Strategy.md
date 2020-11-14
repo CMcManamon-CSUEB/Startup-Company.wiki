@@ -25,14 +25,15 @@ Objective 1:
 Objective 2:
 * (2-year goal) Release Stage 2 of the app which implements image recognition software to identify recyclables from a photo.
     * Key Goals
-        * 5000 new users in the first month.
         * 80% success rate identifying a recyclable item on the first try.
+        * 5000 new users in the first month.
 
 Objective 3:
-* (3-year goal): Create prototype trashcans that utilize our technology to demonstrate its use.
+* (3-year goal): Create a smart trashcan that utilizes our technology to automatically sort recyclables.
     * Key Goals
+        * Reduce the volume of recyclables that end up in the trash by 80%.
         * Deploy trashcans to 20 cities in California.
-        * Reduce the amount of recyclable trash found in landfills by 60%.
+
 
 Objective 4:
 * (5-year goal) Implement the recyclable recognition software in robots.
