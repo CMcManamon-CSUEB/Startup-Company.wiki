@@ -1,5 +1,7 @@
 [<- Ethics Policy](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Ethics-Policy) ---- [Home](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki) ---- [Experimentation and Priorities ->](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Experimentation-Priorities)
 
+# 3B. Ethics Board Members
+
 ## Stuart J. Russell
 ![Stuart J. Russell](https://github.com/CMcManamon-CSUEB/Startup-Company/blob/master/images/205px-Stuart_Russell_01.jpg)
 
