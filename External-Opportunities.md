@@ -1,3 +1,5 @@
+[<- Business Plan](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Business-Plan) ---- [Home](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki) ---- [Teams ->](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Teams)
+
 External opportunities which may grow our market and increase profitability include:
 
 
