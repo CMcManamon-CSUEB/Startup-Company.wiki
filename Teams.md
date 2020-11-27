@@ -1,3 +1,5 @@
+[<- Business Plan](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Business-Plan) ---- [Home](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki) ---- [Strategy ->](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Strategy)
+
 # 1D. Meet the Team
 
 ## Christopher McManamon
