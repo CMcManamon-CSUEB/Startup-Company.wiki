@@ -1,3 +1,5 @@
+[<- Business Plan](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki/Business-Plan) ---- [Home](https://github.com/CMcManamon-CSUEB/Startup-Company/wiki)
+
 ## Case Study: Recycle Nation
 
 Our main competitor is Recycle Nation, which is owned by ERI, a company that facilitates electronic waste recycling. They were able to put together a lot of information to help consumers recycle by affiliating with businesses and waste management services to make that information available through both an app and a website. Their app helps direct electronic waste to collection centers that eventually reach an ERI facility where reusable resources can be extracted.
