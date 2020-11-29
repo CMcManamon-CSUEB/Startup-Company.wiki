@@ -8,4 +8,4 @@
 
 * [Item 4 - Experimentation & Priorities](wiki/Experimentation-Priorities)
 
-* [Item 5 - YouTube Presentation](wiki/YouTube-Presentation)
+* [Item 5 - YouTube Presentation](https://youtu.be/19Jo0oRxp3s)
